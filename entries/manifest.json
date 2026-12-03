@@ -1,0 +1,26 @@
+{
+  "entries": [
+    {
+      "html": "entry-1.html",
+      "width": 1440,
+      "height": 1000,
+      "scale": 2,
+      "detail": "entry-1-detail.html",
+      "detail_width": 1440,
+      "detail_height": 2400,
+      "more": [
+        "pages/02-services.png",
+        "pages/03-process.png",
+        "pages/04-decor-studio.png",
+        "pages/05-portfolio.png",
+        "pages/06-packages-budget.png",
+        "pages/07-timeline-vendors.png",
+        "pages/08-contact.png"
+      ],
+      "title": "Bhuvee Events & Décor: website, brand, portfolio",
+      "description": "Bhuvee, all-in-one event planning & décor: a one-page website that doubles as your proposal and portfolio. Its signature, a round floral moongate (Bhuvi, the earth: one circle for every celebration), is restyled for weddings, birthdays and corporate events. Every brief point has a section: concept, budget, venue, vendors, décor, florals and setup; 6 portfolio styles; packages with a live budget estimator; a timeline; a vendor network. Plum, champagne gold, blush, ivory; Cormorant Garamond and Jost. Image 2 is the brand board, images 3-9 show every section. You get the responsive HTML/CSS/JS site, logo and illustrations as SVG and PDF, PNG/JPG in every size and the font list. Unlimited revisions: any change (colour, font, layout, text) within a few hours. Rate or comment and I will revise. {{LIVE_URL}} {{REPO_URL}}",
+      "pdf": false,
+      "model": "opus"
+    }
+  ]
+}
